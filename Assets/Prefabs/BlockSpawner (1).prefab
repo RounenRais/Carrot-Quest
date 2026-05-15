@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &9078626110091159659
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3066663341920114547}
+  - component: {fileID: 6314225564778089117}
+  m_Layer: 0
+  m_Name: BlockSpawner (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &3066663341920114547
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9078626110091159659}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.12, y: 13.51, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6314225564778089117
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9078626110091159659}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e74e04fec2893184fbcaa57327aa21ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  blockPrefabs:
+  - {fileID: 8893143715738880160, guid: 75a82423a6bc12541977249bf88a58bb, type: 3}
+  - {fileID: 174935688175955100, guid: 40b28559dc23e2b4297f2df63fe02fcc, type: 3}
+  - {fileID: 6747114189709340110, guid: d88e3e979cf5f5c4abf988dc6edf20a9, type: 3}
+  - {fileID: 6404618510438501942, guid: 5ad454ae59aff7347a125448c5288819, type: 3}
+  - {fileID: 2404586311818884821, guid: fc044ac8ccd6afe43b5c8c7811be70ca, type: 3}
+  - {fileID: 4197548440427015001, guid: 95f67ab29a0c14344a06e8433026bde4, type: 3}
+  - {fileID: 1247669264811891261, guid: 05920b85b37533b4583a076d870b69dd, type: 3}
+  fallSpeed: 8
+  spawnInterval: 3
+  spawnWidth: 4
